@@ -1,6 +1,6 @@
 # 🏳️‍🌈 Opinionated Queer License v1.4
 
-© Copyright {Licensor}
+© Copyright Idinist 2026
 
 ## Permissions
 
